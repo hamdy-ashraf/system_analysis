@@ -1,0 +1,99 @@
+:root {
+    --first-color: #d9a441;
+    --second-color: #162E3F;
+}
+
+::-webkit-scrollbar {
+    width: 15px;
+}
+
+::-webkit-scrollbar-track {
+    background-color: var(--second-color);
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: var(--first-color);
+    border-radius: 10px;
+}
+
+::selection {
+    background-color: #162E3F;
+    color: #d9a441;
+}
+
+.g-btn {
+    font-weight: bold;
+}
+
+.g-btn::before {
+    content: "";
+    background-color: var(--first-color);
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: -100%;
+    transition-duration: .5s;
+}
+
+.g-btn:hover {
+    border-color: var(--first-color);
+}
+
+.g-btn:focus {
+    outline: var(--first-color);
+
+}
+
+.g-btn:hover::before {
+    left: 0;
+}
+
+.g-btn span {
+    position: relative;
+    z-index: 1;
+}
+
+.firstColor {
+    color: var(--first-color);
+}
+
+.secondColor {
+    color: var(--second-color);
+}
+
+.secondBg {
+    background-color: var(--second-color);
+}
+
+section {
+    padding-block: 40px;
+    scroll-margin-top: 80px;
+}
+
+h2 {
+    font-size: 50px;
+}
+
+.availableBtn {
+    background-color: #6ee7b7;
+    color: #064e3b;
+}
+
+.returnBtn {
+    background-color: #fef3c7;
+    color: #92400e;
+}
+
+.resevedBtn {
+    border: 2px solid transparent;
+    color: #166534;
+    background-color: #dcfce7;
+    font-size: 21px;
+    font-weight: bolder;
+}
+
+.resevedBtn:hover {
+    background-color: #dcfce7;
+    color: #166534;
+}

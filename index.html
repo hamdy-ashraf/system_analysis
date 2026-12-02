@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/bootstrap.css">
+    <link rel="stylesheet" href="./css/global.css">
+    <link rel="stylesheet" href="./css/index.css">
+    <link rel="stylesheet" href="./css/index.responsive.css">
+    <title>Library</title>
+</head>
+
+<body>
+
+    <!-- Naigation Bar -->
+    <nav class="navbar navbar-expand-lg position-fixed top-0 start-0 w-100">
+        <div class="container">
+            <a class="navbar-brand" href="#"><img src="./SA_images/logo.png" alt=""></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 d-flex column-gap-2">
+                    <li class="nav-item btn rounded-5 py-0">
+                        <a class="nav-link p-1 g-btn active" aria-current="page" href="#Home"><span>Home</span></a>
+                    </li>
+                    <li class="nav-item btn rounded-5 py-0">
+                        <a class="nav-link p-1 g-btn" href="#About"><span>About</span></a>
+                    </li>
+                    <li class="nav-item btn rounded-5 py-0">
+                        <a class="nav-link p-1 g-btn" href="#Catalog"><span>Catalog</span></a>
+                    </li>
+                    <li class="nav-item btn rounded-5 py-0">
+                        <a class="nav-link p-1 g-btn" href="#Book"><span>Manegment</span></a>
+                    </li>
+                    <li class="nav-item btn rounded-5 py-0">
+                        <a class="nav-link p-1 g-btn" href="#Contact"><span>Contact Us</span></a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header Page -->
+    <header id="Home" class="vh-100">
+        <div class="container h-100 d-flex align-items-center">
+            <div class="content text-light position-relative z-1">
+                <h1>Discover Your <br> <span>Favorite</span> Book</h1>
+                <p class="my-3">Explore our vast collection of books, <br> and embark on a journey of knowledge</p>
+                <button class="btn rounded-5 px-4 py-1 g-btn"><span>Discover</span></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Page -->
+    <section id="About">
+        <div class="container">
+            <h2 class="secondColor text-center mb-5">Why Chosse Our Library?</h2>
+            <div class="content">
+                <div class="row">
+                    <div class="col-lg-3 part">
+                        <div class="item  rounded-2">
+                            <div class="head m-auto">
+                                <img src="./SA_images/search_icon.png" class="img-fluid" alt="">
+                            </div>
+                            <div class="body text-center secondColor">
+                                <h5 class="mb-3 mt-4 h4">Easy Book Search</h5>
+                                <p>Find any book quickly <br> with our smart search</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 part">
+                        <div class="item  rounded-2">
+                            <div class="head m-auto">
+                                <img src="./SA_images/online_icon.png" class="img-fluid" alt="">
+                            </div>
+                            <div class="body text-center secondColor">
+                                <h5 class="mb-3 mt-4 h4">Online Reservations</h5>
+                                <p>Reserve your favorite books from anywhere.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 part">
+                        <div class="item  rounded-2">
+                            <div class="head m-auto">
+                                <img src="./SA_images/manage_icon.png" class="img-fluid" alt="">
+                            </div>
+                            <div class="body text-center secondColor">
+                                <h5 class="mb-3 mt-4 h4">Manage Your Loans</h5>
+                                <p>Track your borrowed books and due dates.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 part">
+                        <div class="item  rounded-2">
+                            <div class="head m-auto">
+                                <img src="./SA_images/smart_icon.png" class="img-fluid" alt="">
+                            </div>
+                            <div class="body text-center secondColor">
+                                <h5 class="mb-3 mt-4 h4">Smart Picks</h5>
+                                <p>Discover books that match your interests.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Catalog Page -->
+    <section id="Catalog">
+        <div class="container">
+            <h2 class="text-center secondColor mb-5">Books Catalog</h2>
+            <ul class="nav justify-content-center py-3 d-flex mb-5 column-gap-5">
+                <li class="nav-item">
+                    <a class="nav-link p-0 pb-1 active show" book-type="Drama">Drama</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link p-0 pb-1" book-type="Fantasy">Fantasy</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link p-0 pb-1" book-type="Comedy">Comedy</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link p-0 pb-1" book-type="Science">Science</a>
+                </li>
+            </ul>
+            <div class="content">
+                <div class="row row-gap-5 active show" data-book-type="Drama"></div>
+                <div class="row row-gap-5" data-book-type="Fantasy"></div>
+                <div class="row row-gap-5" data-book-type="Comedy"></div>
+                <div class="row row-gap-5" data-book-type="Science"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Books Popup -->
+    <div class="popup position-fixed top-0 start-0 w-100 h-100 overflow-auto">
+        <div class="box bg-light my-5 rounded-2">
+
+        </div>
+    </div>
+
+    <!-- Manegment Page -->
+    <section id="Book">
+        <div class="container">
+            <h2 class="secondColor text-center mb-5">Books Manegment</h2>
+            <div class="content mb-5">
+                <div class="row">
+
+                </div>
+            </div>
+            <div class="border rounded-3 overflow-auto">
+                <table class="table table-striped mb-0">
+                    <thead>
+                        <tr>
+                            <th>Id</th>
+                            <th>Name</th>
+                            <th>Author</th>
+                            <th>Category</th>
+                            <th>Statues</th>
+                            <th>Options</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Page -->
+    <section id="Contact">
+        <div class="container">
+            <div class="title secondColor text-center mb-5">
+                <h2 class="secondColor">Contact Us</h2>
+                <p>We would love to hear from you</p>
+            </div>
+            <div class="content">
+                <div class="row">
+                    <div class="col-lg-6 box1">
+                        <div class="item px-4">
+                            <div class="head secondColor">
+                                <h3>Get in Touch</h3>
+                                <p>Feel free to reach out to us for any inquiries, suggestions, or support.We're here to
+                                    help!</p>
+                            </div>
+                            <div class="body mt-5">
+                                <div class="row">
+                                    <div class="col-12">
+                                        <div class="item part1 d-flex flex-column row-gap-4">
+                                            <div class="row">
+                                                <div class="col-2">
+                                                    <div class="item location"><i class="fa-solid fa-location-dot"></i>
+                                                    </div>
+                                                </div>
+                                                <div class="col-10">
+                                                    <div class="item">
+                                                        <h5>Our Location</h5>
+                                                        <p>Helwan University, Faculty of Computers, Cairo, Egypt</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="row">
+                                                <div class="col-2">
+                                                    <div class="item location"><i class="fa-solid fa-phone"></i></div>
+                                                </div>
+                                                <div class="col-10">
+                                                    <div class="item">
+                                                        <h5>Call Us</h5>
+                                                        <p>+0201094704039</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="row">
+                                                <div class="col-2">
+                                                    <div class="item location"><i class="fa-solid fa-envelope"></i>
+                                                    </div>
+                                                </div>
+                                                <div class="col-10">
+                                                    <div class="item">
+                                                        <h5>Email Us</h5>
+                                                        <p>hamdyashraf15826@gmail.com</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="row media bg-light">
+                                                <div class="col-3">
+                                                    <div class="item"><i
+                                                            class="fa-brands fa-facebook-f"></i></i>
+                                                    </div>
+                                                </div>
+                                                <div class="col-3">
+                                                    <div class="item">
+                                                        <i class="fa-brands fa-instagram"></i>
+                                                    </div>
+                                                </div>
+                                                <div class="col-3">
+                                                    <div class="item">
+                                                        <i class="fa-brands fa-linkedin-in"></i>
+                                                    </div>
+                                                </div>
+                                                <div class="col-3">
+                                                    <div class="item">
+                                                        <i class="fa-brands fa-twitter"></i>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 box2">
+                        <div class="item px-4">
+                            <div class="row">
+                                <div class="col-2">
+                                    <div class="item location"><i class="fa-solid fa-paper-plane"></i></div>
+                                </div>
+                                <div class="col-10">
+                                    <div class="item">
+                                        <h4>Send Us a Message</h4>
+                                        <p>Fill out the form below and we'll get back to you soon.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <form class="d-flex flex-column row-gap-4">
+                                <input class="form-control" type="text" placeholder="Enter Name..." name="name">
+                                <input class="form-control" type="email" placeholder="Enter Email..." name="email">
+                                <input class="form-control" type="text" placeholder="Enter Number..." name="number">
+                                <textarea name="message" class="form-control" placeholder="Message..." id=""></textarea>
+                                <button class="g-btn position-relative overflow-hidden secontColor btn"><span
+                                        class="position-relative z-1 fs-5">Send</span></button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <script src="./js/books.js"></script>
+    <script src="./js/bootsrap.js"></script>
+    <script src="./js/function.js"></script>
+    <script src="./js/index.js"></script>
+</body>
+
+</html>

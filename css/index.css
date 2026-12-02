@@ -1,0 +1,349 @@
+nav {
+    z-index: 100;
+    background-color: var(--second-color);
+}
+
+nav .navbar-nav .nav-item {
+    position: relative;
+    overflow: hidden;
+}
+
+nav .navbar-nav .nav-item .nav-link {
+    color: var(--first-color);
+    font-size: 18px;
+}
+
+nav .navbar-nav .nav-item .nav-link:hover {
+    color: #fff;
+}
+
+header {
+    background-image: url("../SA_images/header_bg.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+}
+
+header::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, .5);
+    width: 100%;
+    height: 100%;
+} 
+
+header .content h1 {
+    font-size: 70px;
+}
+
+header .content h1 span {
+    color: var(--first-color);
+    text-shadow: 1px 1px 3px var(--first-color);
+    font-weight: bolder;
+}
+
+header .content p {
+    font-size: 20px;
+}
+
+header .content button {
+    font-size: 25px;
+    border: 2px solid var(--first-color);
+    position: relative;
+    overflow: hidden;
+    color: var(--first-color);
+}
+
+#About {
+    background-color: #f7f5ef;
+}
+
+#About .part .item {
+    padding: 20px 15px;
+    box-shadow: 3px 3px 10px 3px #ddd;
+    border: 2px solid transparent;
+    transition-duration: .5s;
+    transition-property: all;
+}
+
+#About .part .item:hover {
+    box-shadow: 3px 3px 10px 3px var(--first-color);
+    border: 2px solid var(--first-color);
+    outline: none;
+    transform: translateY(-10px);
+}
+
+#About .part .item .head {
+    width: 50px;
+}
+
+#Catalog {
+    background-color: #e8ded0;
+}
+
+#Catalog .nav {
+    border-block: 1px solid var(--second-color);
+}
+
+#Catalog .nav .nav-item .nav-link {
+    font-size: 25px;
+    color: var(--second-color);
+    position: relative;
+    cursor: pointer;
+}
+
+#Catalog .nav .nav-item .nav-link.active::before,
+#Catalog .nav .nav-item .nav-link.active::after {
+    transform: scale(1);
+}
+
+#Catalog .nav .nav-item .nav-link::before,
+#Catalog .nav .nav-item .nav-link::after {
+    content: "";
+    background-color: var(--first-color);
+    width: 100%;
+    height: 2px;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    transform: scale(0);
+    transition-duration: .5s;
+}
+
+#Catalog .nav .nav-item .nav-link::after {
+    top: calc(100% + 5px);
+}
+
+#Catalog .nav .nav-item .nav-link:hover::before,
+#Catalog .nav .nav-item .nav-link:hover::after {
+    transform: scale(1);
+}
+
+#Catalog .content .row {
+    display: none;
+    opacity: 0;
+    transition-duration: 1s;
+}
+
+#Catalog .content .row.active {
+    display: flex;
+}
+
+#Catalog .content .row.show {
+    opacity: 1;
+}
+
+#Catalog .content .part .item {
+    padding: 30px;
+    box-shadow: 3px 3px 10px 3px var(--second-color);
+}
+
+#Catalog .content .part .item .body button {
+    border:  2px solid var(--second-color);
+    font-size: 20px;
+}
+
+#Catalog .content .part .item .body .g-btn::before {
+    background-color: var(--second-color);
+}
+
+#Catalog .content .part .item .body button span {
+    color: var(--second-color);
+    transition-duration: .5s;
+}
+
+#Catalog .content .part .item .body button i {
+    position: relative;
+    transition-duration: .5s;
+}
+
+#Catalog .content .part .item .body button:hover span,
+#Catalog .content .part .item .body button:hover i {
+    color: #fff;
+}
+
+.popup {
+    background-color: rgba(0, 0, 0, .5);
+    z-index: 200;
+    display: none;
+    opacity: 0;
+    transition-duration: 1s;
+}
+
+.popup.active {
+    display: block;
+}
+
+.popup.show {
+    opacity: 1;
+}
+
+.popup .box {
+    width: 75%;
+    margin: auto;
+    transform: translateY(-50%); 
+    transition-duration: 1s;
+}
+
+.popup.show .box {
+    transform: translateY(0%); 
+}
+
+.popup .box p {
+    font-size: 18px;
+    line-height: 2;
+}
+
+.popup .box .g-btn {
+    border: 2px solid var(--second-color);
+    color: var(--second-color);
+    font-size: 20px;
+    padding: 5px 15px;
+}
+
+.popup .box .g-btn::before {
+    background-color: var(--second-color);
+}
+
+.popup .box .g-btn span {
+    transition-duration: .5s;
+}
+
+.popup .box .g-btn:hover span {
+    color: #fff;
+}
+
+#Book .content .total {
+    background: linear-gradient(to right, #2563eb, #4338ca);
+    color: #fff;
+    letter-spacing: 1px;
+}
+
+#Book .content .available {
+    background: linear-gradient(to right, #10b981, #0d9488);
+    color: #fff;
+    letter-spacing: 1px;
+}
+
+#Book .content .borrowed {
+    background: linear-gradient(to right, #fb7185, #f59e0b);
+    color: #fff;
+    letter-spacing: 1px;
+}
+
+#Book .btn:hover {
+    background-color: var(--second-color);
+}
+
+#Book td.statu span {
+    width: fit-content;
+    padding: 5px;
+    margin-top: 5px;
+    display: block;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+#Contact {
+    background-color: #fcf9f6;
+}
+
+#Contact .title h2 {
+    font-size: 60px;
+}
+
+#Contact .title p {
+    font-size: 20px;
+}
+
+#Contact .content .location:not(.media) {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: var(--second-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #f5efe4;
+    font-size: 30px;
+}
+
+#Contact .content .media i {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+#Contact .content .media [class*=facebook]{
+    background-color: #1877F2;
+}
+#Contact .content .media [class*=instagram]{
+    background-color: #E4405F;
+}
+#Contact .content .media [class*=linkedin]{
+    background-color: #0A66C2;
+}
+#Contact .content .media [class*=twitter]{
+    background-color: #1DA1F2;
+}
+
+#Contact .content .part1 .row {
+    background-color: #f5efe4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+#Contact .box2 {
+    box-shadow: 3px 3px 10px 3px #ddd;
+    padding-block: 30px;
+    border-radius: 10px;
+}
+
+#Contact form >* {
+    width: 100%;
+}
+
+#Contact form textarea {
+    resize: none;
+    height: 150px;
+    padding: 10px;
+}
+
+#Contact form .btn {
+    border: 2px solid var(--second-color);
+    letter-spacing: 1px;
+}
+
+#Contact form .btn:hover {
+    border-color: var(--second-color);
+}
+
+#Contact form .btn::before {
+    background-color: var(--second-color);
+}
+
+#Contact form .btn span {
+    transition-duration: .5s;
+}
+
+#Contact form .btn:hover span {
+    color: #fff;
+}
+
+
+
+
+
+
