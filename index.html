@@ -115,7 +115,7 @@
     <section id="Catalog">
         <div class="container">
             <h2 class="text-center secondColor mb-5">Books Catalog</h2>
-            <ul class="nav justify-content-center py-3 d-flex mb-5 column-gap-5">
+            <ul class="nav justify-content-center py-3 d-flex mb-2 column-gap-5">
                 <li class="nav-item">
                     <a class="nav-link p-0 pb-1 active show" book-type="Drama">Drama</a>
                 </li>
@@ -129,6 +129,11 @@
                     <a class="nav-link p-0 pb-1" book-type="Science">Science</a>
                 </li>
             </ul>
+            <div class="searchInput text-center m-auto position-relative">
+                <i class="fa-solid fa-magnifying-glass search position-absolute"></i>
+                <input type="text" placeholder="Search..." class=" border rounded-5 m-auto my-5 py-2">
+                <i class="fa-solid fa-xmark reset position-absolute d-none"></i>
+            </div>
             <div class="content">
                 <div class="row row-gap-5 active show" data-book-type="Drama"></div>
                 <div class="row row-gap-5" data-book-type="Fantasy"></div>

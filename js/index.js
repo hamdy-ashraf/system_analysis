@@ -5,7 +5,9 @@ let navLinks = document.querySelectorAll("#Catalog .nav-link"),
     avaliable = allBooks.length,
     bookRow = document.querySelector("#Book .row"),
     tbody = document.querySelector("#Book tbody"),
-    body = document.querySelector("body");
+    body = document.querySelector("body"),
+    searchInput = document.querySelector("#Catalog input"),
+    searchIcon = document.querySelector("#Catalog i.reset");
 
 showBooks(drama);
 showPopupBooks(drama);
@@ -93,3 +95,19 @@ tableBtns.forEach(function (btn) {
 
 pushBookRow();
 
+searchInput.addEventListener("keyup", function(){
+    let bookType = drama.filter((type) => type.name.toLocaleLowerCase().includes(this.value.toLocaleLowerCase()));
+        showBooks(bookType);
+    if(this.value) {
+        searchIcon.classList.remove("d-none");
+    } else {
+        searchIcon.classList.add("d-none");
+    }
+})
+
+searchIcon.addEventListener("click", function(){
+    console.log("ok")
+    searchInput.value = "";
+    showBooks(drama);
+    searchIcon.classList.add("d-none");
+})
